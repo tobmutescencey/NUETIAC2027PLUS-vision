@@ -1,0 +1,23 @@
+@profiles 1
+# name Hmin Hmax Smin Smax Vmin Vmax
+blue 110 130 175 255 35 255
+blue 110 130 125 174 35 129
+light_blue 95 121 35 174 130 255
+black 0 179 50 200 20 105
+black 0 179 0 49 10 90
+yellow 19 36 82 255 140 255
+yellow 19 36 195 255 100 139
+green 40 96 65 255 75 255
+red 168 10 70 255 85 255
+black 0 179 0 255 0 19
+light_blue 108 143 19 45 170 255
+light_blue 120 155 8 28 210 255
+light_blue 95 109 175 220 175 255
+
+# 每个名称声明一次策略。start 独立于 HSV 的 Vmin。
+@profile blue start=35
+@profile light_blue start=130 appearance=blue reflection=black
+@profile black start=0 low_step=5 low_edges=36 morph=open geometry=dark disk=both appearance=reflective
+@profile yellow start=100
+@profile green start=75
+@profile red start=85
